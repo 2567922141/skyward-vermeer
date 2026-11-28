@@ -1,5 +1,5 @@
 version=0.5.0
 name=skyward-v0.5.0-vermeer-OS3.0.307.0.WNKCNXM.zip
-sha256=ad0c9a82031ae180455b0b4207e29207789ad2bb0a1adde7d0d8aab1be3b3ab4
-size=46464403
+sha256=e05e6b1b240d5e52221ab763d84b3b7479b0422f25020b13751015d18d76c07b
+size=46464310
 link=https://github.com/2567922141/skyward-vermeer/releases/download/v0.5.0/skyward-v0.5.0-vermeer-OS3.0.307.0.WNKCNXM.zip
