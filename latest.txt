@@ -1,5 +1,5 @@
-version=0.5.0-vermeer.0.0.5
-name=skyward-0.5.0-vermeer-0.0.5.zip
-sha256=5baa805d22f6865f3e787847d1516aa3a35e0c6fde553824865e067e0ce3d320
-size=46463899
-link=https://github.com/2567922141/skyward-vermeer/releases/download/v0.5.0-vermeer.0.0.5/skyward-0.5.0-vermeer-0.0.5.zip
+version=0.5.0-vermeer.0.0.6
+name=skyward-0.5.0-vermeer-0.0.6.zip
+sha256=fded606ed451a43fab74be25b3b45089bbd0d139a4bedd325b84efaf30f03dcb
+size=46464637
+link=https://github.com/2567922141/skyward-vermeer/releases/download/v0.5.0-vermeer.0.0.6/skyward-0.5.0-vermeer-0.0.6.zip
